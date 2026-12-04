@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,26 +6,47 @@
     body {
       background: black url("https://www.transparenttextures.com/patterns/stardust.png");
       color: #00FFCC;
-      font-family: "Comic Sans MS", 
+      font-family: "Comic Sans MS", sans-serif;
       text-align: center;
     }
+    .btn-group {
+      margin-top: 60px;
+    }
     .enter-btn {
-      font-size: 2em;
-      background-color: yellow;
+      display: inline-block;
+      font-size: 1.3em;
+      font-weight: bold;
+      text-decoration: none;
+      color: #00FFCC;
+      background-color: #141414;
       padding: 10px 20px;
+      margin: 10px;
       border: 4px double #FF00FF;
       cursor: pointer;
-      margin-top: 100px;
+    }
+    .enter-btn:hover {
+      background-color: #FF00FF;
+      color: black;
+    }
+    .leave-btn {
+      color: #FF6666;
+      border-color: #FF3333;
+    }
+    .leave-btn:hover {
+      background-color: #FF3333;
+      color: black;
     }
   </style>
 </head>
 <body>
-  <h1> Welcome to Respun. <3</h1>
+  <h1>Welcome to Respun. &lt;3</h1>
   <p>Best viewed on Desktop/Laptop!</p>
   <p>By entering this site, you no longer hold me accountable for anything that may offend you or any links you click that offend/disturb you</p>
-  <p> Do you understand and agree?</p>
-  <br><br>
-  <a href="main.html"><div class="enter-btn">Yes I agree, ENTER</div></a>
-  <a href="https://www.paranoia.com"><div class="enter-btn">I do not agree, LEAVE</div></a>
+  <p>Do you understand and agree?</p>
+
+  <div class="btn-group">
+    <a href="main.html" class="enter-btn">Yes I agree, ENTER</a>
+    <a href="https://www.paranoia.com" class="enter-btn leave-btn">I do not agree, LEAVE</a>
+  </div>
 </body>
 </html>
